@@ -1,0 +1,203 @@
+{"id": "0", "parent_id": null, "level": 0, "name": "Software Engineering"}
+{"id": "1", "parent_id": "0", "level": 1, "name": "Web Development"}
+{"id": "1.1", "parent_id": "1", "level": 2, "name": "Web Architecture & Protocols"}
+{"id": "1.2", "parent_id": "1", "level": 2, "name": "Browser & Rendering Models"}
+{"id": "1.3", "parent_id": "1", "level": 2, "name": "Web UX & Accessibility"}
+{"id": "1.4", "parent_id": "1", "level": 2, "name": "Web Security"}
+{"id": "1.5", "parent_id": "1", "level": 2, "name": "Web APIs & Integration"}
+{"id": "1.6", "parent_id": "1", "level": 2, "name": "Web Performance & Caching"}
+{"id": "1.7", "parent_id": "1", "level": 2, "name": "SEO & Discoverability"}
+{"id": "2", "parent_id": "0", "level": 1, "name": "DevOps & Cloud Engineering"}
+{"id": "2.1", "parent_id": "2", "level": 2, "name": "Continuous Delivery (CI/CD)"}
+{"id": "2.1.1", "parent_id": "2.1", "level": 3, "name": "Pipeline Orchestration"}
+{"id": "2.1.2", "parent_id": "2.1", "level": 3, "name": "Artifacts & Versioning"}
+{"id": "2.1.3", "parent_id": "2.1", "level": 3, "name": "Progressive Delivery"}
+{"id": "2.1.4", "parent_id": "2.1", "level": 3, "name": "Test Stages & Quality Gates"}
+{"id": "2.2", "parent_id": "2", "level": 2, "name": "Infrastructure as Code (IaC)"}
+{"id": "2.2.1", "parent_id": "2.2", "level": 3, "name": "IaC Modules & Stacks"}
+{"id": "2.2.2", "parent_id": "2.2", "level": 3, "name": "Config Management"}
+{"id": "2.2.3", "parent_id": "2.2", "level": 3, "name": "Policy as Code"}
+{"id": "2.2.4", "parent_id": "2.2", "level": 3, "name": "Secrets & Key Management"}
+{"id": "2.3", "parent_id": "2", "level": 2, "name": "Cloud Platforms"}
+{"id": "2.3.1", "parent_id": "2.3", "level": 3, "name": "Containers & Orchestration"}
+{"id": "2.3.1.1", "parent_id": "2.3.1", "level": 4, "name": "Docker & containerd"}
+{"id": "2.3.1.2", "parent_id": "2.3.1", "level": 4, "name": "Image Build & Registries (OCI, BuildKit, SBOM)"}
+{"id": "2.3.1.3", "parent_id": "2.3.1", "level": 4, "name": "Compose & Local Orchestration (docker-compose, Tilt)"}
+{"id": "2.3.1.4", "parent_id": "2.3.1", "level": 4, "name": "Podman & Alternatives"}
+{"id": "2.3.2", "parent_id": "2.3", "level": 3, "name": "Kubernetes Ecosystem"}
+{"id": "2.3.2.1", "parent_id": "2.3.2", "level": 4, "name": "Core Components"}
+{"id": "2.3.2.2", "parent_id": "2.3.2", "level": 4, "name": "Cluster Operations & Scaling"}
+{"id": "2.3.2.3", "parent_id": "2.3.2", "level": 4, "name": "Networking & Service Mesh"}
+{"id": "2.3.2.4", "parent_id": "2.3.2", "level": 4, "name": "Observability & Logging"}
+{"id": "2.3.2.5", "parent_id": "2.3.2", "level": 4, "name": "Security & Policy"}
+{"id": "2.3.2.6", "parent_id": "2.3.2", "level": 4, "name": "Storage & Persistence"}
+{"id": "2.3.2.7", "parent_id": "2.3.2", "level": 4, "name": "Ecosystem & Operators"}
+{"id": "2.3.3", "parent_id": "2.3", "level": 3, "name": "Serverless & FaaS"}
+{"id": "2.3.4", "parent_id": "2.3", "level": 3, "name": "Observability"}
+{"id": "2.3.4.1", "parent_id": "2.3.4", "level": 4, "name": "OpenTelemetry (Metrics/Logs/Traces)"}
+{"id": "2.3.4.2", "parent_id": "2.3.4", "level": 4, "name": "Prometheus & Alerting"}
+{"id": "2.3.4.3", "parent_id": "2.3.4", "level": 4, "name": "Grafana & Dashboards"}
+{"id": "2.3.4.4", "parent_id": "2.3.4", "level": 4, "name": "Tracing (Jaeger/Tempo/Zipkin)"}
+{"id": "2.3.4.5", "parent_id": "2.3.4", "level": 4, "name": "Logging (ELK/Opensearch/Loki)"}
+{"id": "2.3.5", "parent_id": "2.3", "level": 3, "name": "Cost Management & FinOps"}
+{"id": "2.4", "parent_id": "2", "level": 2, "name": "Team Topologies & Org Design"}
+{"id": "2.5", "parent_id": "2", "level": 2, "name": "SRE & Reliability Culture"}
+{"id": "2.6", "parent_id": "2", "level": 2, "name": "Platform Engineering & DevEx"}
+{"id": "3", "parent_id": "0", "level": 1, "name": "Software Architecture & Design"}
+{"id": "3.1", "parent_id": "3", "level": 2, "name": "Architectural Patterns"}
+{"id": "3.1.1", "parent_id": "3.1", "level": 3, "name": "Layered & Hexagonal Architecture"}
+{"id": "3.1.2", "parent_id": "3.1", "level": 3, "name": "Microservices & SOA"}
+{"id": "3.1.3", "parent_id": "3.1", "level": 3, "name": "Event-Driven Architecture"}
+{"id": "3.1.4", "parent_id": "3.1", "level": 3, "name": "CQRS & Event Sourcing"}
+{"id": "3.1.5", "parent_id": "3.1", "level": 3, "name": "Modular Monolith"}
+{"id": "3.1.6", "parent_id": "3.1", "level": 3, "name": "Serverless & Function Architecture"}
+{"id": "3.1.7", "parent_id": "3.1", "level": 3, "name": "Domain-Driven Design (DDD)"}
+{"id": "3.2", "parent_id": "3", "level": 2, "name": "Design Principles"}
+{"id": "3.3", "parent_id": "3", "level": 2, "name": "API Integration & Governance"}
+{"id": "3.3.1", "parent_id": "3.3", "level": 3, "name": "API Design"}
+{"id": "3.3.2", "parent_id": "3.3", "level": 3, "name": "API Gateways & Management"}
+{"id": "3.3.3", "parent_id": "3.3", "level": 3, "name": "Versioning & Lifecycle"}
+{"id": "3.3.4", "parent_id": "3.3", "level": 3, "name": "Security & Compliance"}
+{"id": "3.3.5", "parent_id": "3.3", "level": 3, "name": "Contract Testing & Mocking"}
+{"id": "3.4", "parent_id": "3", "level": 2, "name": "System Integration"}
+{"id": "3.5", "parent_id": "3", "level": 2, "name": "Streaming & Real-Time"}
+{"id": "3.5.1", "parent_id": "3.5", "level": 3, "name": "Event Streaming Platforms"}
+{"id": "3.5.2", "parent_id": "3.5", "level": 3, "name": "Event Modeling & Schemas"}
+{"id": "3.5.3", "parent_id": "3.5", "level": 3, "name": "Stream Processing"}
+{"id": "3.5.4", "parent_id": "3.5", "level": 3, "name": "Event Sourcing & CQRS"}
+{"id": "4", "parent_id": "0", "level": 1, "name": "Java Ecosystem"}
+{"id": "4.1", "parent_id": "4", "level": 2, "name": "Spring & Spring Boot"}
+{"id": "4.1.1", "parent_id": "4.1", "level": 3, "name": "Spring Web & Data"}
+{"id": "4.1.2", "parent_id": "4.1", "level": 3, "name": "Spring Cloud"}
+{"id": "4.1.3", "parent_id": "4.1", "level": 3, "name": "Reactive (WebFlux)"}
+{"id": "4.1.4", "parent_id": "4.1", "level": 3, "name": "Spring Testing"}
+{"id": "4.2", "parent_id": "4", "level": 2, "name": "Jakarta EE & MicroProfile"}
+{"id": "4.2.1", "parent_id": "4.2", "level": 3, "name": "JAX-RS & CDI"}
+{"id": "4.2.2", "parent_id": "4.2", "level": 3, "name": "MicroProfile Core"}
+{"id": "4.2.3", "parent_id": "4.2", "level": 3, "name": "Persistence & Transactions"}
+{"id": "4.2.4", "parent_id": "4.2", "level": 3, "name": "Runtimes (Quarkus/Helidon)"}
+{"id": "4.3", "parent_id": "4", "level": 2, "name": "JVM Tooling"}
+{"id": "4.3.1", "parent_id": "4.3", "level": 3, "name": "Build Tools (Maven/Gradle)"}
+{"id": "4.3.2", "parent_id": "4.3", "level": 3, "name": "Observability (JVM)"}
+{"id": "4.3.3", "parent_id": "4.3", "level": 3, "name": "Performance & GC Tuning"}
+{"id": "4.3.4", "parent_id": "4.3", "level": 3, "name": "Testing (JUnit/Mockito)"}
+{"id": "4.4", "parent_id": "4", "level": 2, "name": "Java Language & JVM Internals"}
+{"id": "4.4.1", "parent_id": "4.4", "level": 3, "name": "Java Language Evolution"}
+{"id": "4.4.2", "parent_id": "4.4", "level": 3, "name": "JVM Architecture"}
+{"id": "4.4.3", "parent_id": "4.4", "level": 3, "name": "Performance & Tuning"}
+{"id": "4.4.4", "parent_id": "4.4", "level": 3, "name": "Toolchain & Compiler"}
+{"id": "4.5", "parent_id": "4", "level": 2, "name": "Kotlin"}
+{"id": "4.5.1", "parent_id": "4.5", "level": 3, "name": "Kotlin Language"}
+{"id": "4.5.2", "parent_id": "4.5", "level": 3, "name": "Kotlin Multiplatform"}
+{"id": "4.5.3", "parent_id": "4.5", "level": 3, "name": "Kotlin Tooling"}
+{"id": "4.5.4", "parent_id": "4.5", "level": 3, "name": "Kotlin + Spring Integration"}
+{"id": "5", "parent_id": "0", "level": 1, "name": ".NET & C# Development"}
+{"id": "5.1", "parent_id": "5", "level": 2, "name": "ASP.NET (Classic & Core)"}
+{"id": "5.1.1", "parent_id": "5.1", "level": 3, "name": "Minimal APIs & MVC"}
+{"id": "5.1.2", "parent_id": "5.1", "level": 3, "name": "gRPC & SignalR"}
+{"id": "5.1.3", "parent_id": "5.1", "level": 3, "name": "Entity Framework Core"}
+{"id": "5.1.4", "parent_id": "5.1", "level": 3, "name": "Identity & Auth"}
+{"id": "5.2", "parent_id": "5", "level": 2, "name": ".NET Cloud-Native"}
+{"id": "5.2.1", "parent_id": "5.2", "level": 3, "name": "Containers & K8s for .NET"}
+{"id": "5.2.2", "parent_id": "5.2", "level": 3, "name": "Dapr & Service Mesh"}
+{"id": "5.2.3", "parent_id": "5.2", "level": 3, "name": "Observability (.NET)"}
+{"id": "5.2.4", "parent_id": "5.2", "level": 3, "name": "Resilience (Polly)"}
+{"id": "5.2.5", "parent_id": "5.2", "level": 3, "name": "Azure Services for .NET (AKS, App Service, Functions, Monitor)"}
+{"id": "5.3", "parent_id": "5", "level": 2, "name": ".NET Tooling"}
+{"id": "5.3.1", "parent_id": "5.3", "level": 3, "name": "Build & CI"}
+{"id": "5.3.2", "parent_id": "5.3", "level": 3, "name": "Testing (xUnit/NUnit)"}
+{"id": "5.3.3", "parent_id": "5.3", "level": 3, "name": "Performance Profiling"}
+{"id": "5.3.4", "parent_id": "5.3", "level": 3, "name": "Packaging & NuGet"}
+{"id": "5.3.5", "parent_id": "5.3", "level": 3, "name": "IDEs (Visual Studio, VS Code)"}
+{"id": "5.4", "parent_id": "5", "level": 2, "name": ".NET UI & Client Development"}
+{"id": "5.4.1", "parent_id": "5.4", "level": 3, "name": "WPF"}
+{"id": "5.4.2", "parent_id": "5.4", "level": 3, "name": "WinUI"}
+{"id": "5.4.3", "parent_id": "5.4", "level": 3, "name": "MAUI"}
+{"id": "5.4.4", "parent_id": "5.4", "level": 3, "name": "Xamarin.Forms (Legacy)"}
+{"id": "5.4.5", "parent_id": "5.4", "level": 3, "name": "Blazor (WebAssembly & Server)"}
+{"id": "6", "parent_id": "0", "level": 1, "name": "JavaScript Ecosystem"}
+{"id": "6.1", "parent_id": "6", "level": 2, "name": "JavaScript & TypeScript Core"}
+{"id": "6.1.1", "parent_id": "6.1", "level": 3, "name": "JavaScript Language"}
+{"id": "6.1.2", "parent_id": "6.1", "level": 3, "name": "TypeScript Language"}
+{"id": "6.2", "parent_id": "6", "level": 2, "name": "Node.js Runtime & Backend JS"}
+{"id": "6.2.1", "parent_id": "6.2", "level": 3, "name": "API Frameworks (Express, NestJS, Fastify)"}
+{"id": "6.2.2", "parent_id": "6.2", "level": 3, "name": "Serverless (Node)"}
+{"id": "6.2.3", "parent_id": "6.2", "level": 3, "name": "Runtimes & Performance"}
+{"id": "6.2.4", "parent_id": "6.2", "level": 3, "name": "Testing (JS Backend)"}
+{"id": "6.3", "parent_id": "6", "level": 2, "name": "Angular Ecosystem"}
+{"id": "6.3.1", "parent_id": "6.3", "level": 3, "name": "Angular CLI & Workspace"}
+{"id": "6.3.2", "parent_id": "6.3", "level": 3, "name": "Standalone Components & Signals"}
+{"id": "6.3.3", "parent_id": "6.3", "level": 3, "name": "Routing & Navigation"}
+{"id": "6.3.4", "parent_id": "6.3", "level": 3, "name": "Forms (Template & Reactive)"}
+{"id": "6.3.5", "parent_id": "6.3", "level": 3, "name": "HTTP & Interceptors"}
+{"id": "6.3.6", "parent_id": "6.3", "level": 3, "name": "State Management (NgRx/Signals Store)"}
+{"id": "6.3.7", "parent_id": "6.3", "level": 3, "name": "SSR & Hydration (Angular Universal)"}
+{"id": "6.3.8", "parent_id": "6.3", "level": 3, "name": "Testing (Unit/E2E)"}
+{"id": "6.3.9", "parent_id": "6.3", "level": 3, "name": "Performance & Build (Builders)"}
+{"id": "6.3.10", "parent_id": "6.3", "level": 3, "name": "Styling & UI (SCSS/Tailwind)"}
+{"id": "6.3.11", "parent_id": "6.3", "level": 3, "name": "Monorepo & Nx"}
+{"id": "6.3.12", "parent_id": "6.3", "level": 3, "name": "Module Federation & Micro Frontends"}
+{"id": "6.3.13", "parent_id": "6.3", "level": 3, "name": "Linting & Code Quality"}
+{"id": "6.3.14", "parent_id": "6.3", "level": 3, "name": "Accessibility & i18n"}
+{"id": "6.3.15", "parent_id": "6.3", "level": 3, "name": "Observability (Web Vitals/OTEL)"}
+{"id": "6.3.16", "parent_id": "6.3", "level": 3, "name": "Security (XSS/CSRF/Trusted Types)"}
+{"id": "6.4", "parent_id": "6", "level": 2, "name": "React & Next.js Ecosystem"}
+{"id": "6.4.1", "parent_id": "6.4", "level": 3, "name": "React Core (Component Model, Hooks, Context)"}
+{"id": "6.4.2", "parent_id": "6.4", "level": 3, "name": "Next.js (Routing, SSR/SSG, App Router)"}
+{"id": "6.4.3", "parent_id": "6.4", "level": 3, "name": "State Management (Redux, Zustand, RTK Query etc.)"}
+{"id": "6.5", "parent_id": "6", "level": 2, "name": "Vue & Nuxt Ecosystem"}
+{"id": "6.5.1", "parent_id": "6.5", "level": 3, "name": "Vue Core (Reactivity, Composition API)"}
+{"id": "6.5.2", "parent_id": "6.5", "level": 3, "name": "Nuxt (SSR/SSG, Routing, Server Components)"}
+{"id": "6.6", "parent_id": "6", "level": 2, "name": "Tooling & Build Systems"}
+{"id": "6.6.1", "parent_id": "6.6", "level": 3, "name": "Bundlers & Dev Servers (Webpack, Vite, esbuild, Parcel)"}
+{"id": "6.6.2", "parent_id": "6.6", "level": 3, "name": "Monorepos (Nx, Turborepo, Rush)"}
+{"id": "6.6.3", "parent_id": "6.6", "level": 3, "name": "Package Management (npm, Yarn, pnpm)"}
+{"id": "6.6.4", "parent_id": "6.6", "level": 3, "name": "Linting & Formatting (ESLint, Prettier)"}
+{"id": "7", "parent_id": "0", "level": 1, "name": "AI & Machine Learning"}
+{"id": "7.1", "parent_id": "7", "level": 2, "name": "ML Engineering"}
+{"id": "7.1.1", "parent_id": "7.1", "level": 3, "name": "Data Prep & Feature Engineering"}
+{"id": "7.1.2", "parent_id": "7.1", "level": 3, "name": "Model Training"}
+{"id": "7.1.3", "parent_id": "7.1", "level": 3, "name": "Model Serving"}
+{"id": "7.1.4", "parent_id": "7.1", "level": 3, "name": "Evaluation & Experiment Tracking"}
+{"id": "7.2", "parent_id": "7", "level": 2, "name": "Generative AI"}
+{"id": "7.2.1", "parent_id": "7.2", "level": 3, "name": "Prompting & RAG"}
+{"id": "7.2.2", "parent_id": "7.2", "level": 3, "name": "AI Agents & Orchestration"}
+{"id": "7.2.3", "parent_id": "7.2", "level": 3, "name": "Safety & Guardrails"}
+{"id": "7.2.4", "parent_id": "7.2", "level": 3, "name": "Fine-Tuning & Distillation"}
+{"id": "7.2.5", "parent_id": "7.2", "level": 3, "name": "Domain & Business Agents"}
+{"id": "7.3", "parent_id": "7", "level": 2, "name": "MLOps & LLMOps"}
+{"id": "7.3.1", "parent_id": "7.3", "level": 3, "name": "CI/CT/CD for Models"}
+{"id": "7.3.2", "parent_id": "7.3", "level": 3, "name": "Monitoring & Drift Detection"}
+{"id": "7.3.3", "parent_id": "7.3", "level": 3, "name": "Governance & Registry"}
+{"id": "7.3.4", "parent_id": "7.3", "level": 3, "name": "Data & Access Controls"}
+{"id": "7.3.5", "parent_id": "7.3", "level": 3, "name": "LLMOps Workflows (Prompt Stores, Evaluation)"}
+{"id": "7.3.6", "parent_id": "7.3", "level": 3, "name": "Model Deployment Patterns (Batch/Online/Streaming)"}
+{"id": "7.4", "parent_id": "7", "level": 2, "name": "Features & Labeling"}
+{"id": "8", "parent_id": "0", "level": 1, "name": "Testing & Quality Assurance"}
+{"id": "8.1", "parent_id": "8", "level": 2, "name": "Unit & Integration Testing"}
+{"id": "8.2", "parent_id": "8", "level": 2, "name": "Test Automation"}
+{"id": "8.3", "parent_id": "8", "level": 2, "name": "Release Quality & Gates"}
+{"id": "9", "parent_id": "0", "level": 1, "name": "Security & Privacy Engineering"}
+{"id": "9.1", "parent_id": "9", "level": 2, "name": "Application Security"}
+{"id": "9.1.1", "parent_id": "9.1", "level": 3, "name": "OWASP Top 10"}
+{"id": "9.1.2", "parent_id": "9.1", "level": 3, "name": "Secure Coding Practices"}
+{"id": "9.1.3", "parent_id": "9.1", "level": 3, "name": "Dependency & Supply Chain Security"}
+{"id": "9.1.4", "parent_id": "9.1", "level": 3, "name": "Threat Modeling"}
+{"id": "9.2", "parent_id": "9", "level": 2, "name": "Identity & Access Management"}
+{"id": "9.2.1", "parent_id": "9.2", "level": 3, "name": "OAuth2 & OpenID Connect"}
+{"id": "9.2.2", "parent_id": "9.2", "level": 3, "name": "SSO & Federation (SAML, SCIM)"}
+{"id": "9.2.3", "parent_id": "9.2", "level": 3, "name": "MFA & Passkeys"}
+{"id": "9.3", "parent_id": "9", "level": 2, "name": "Security Automation"}
+{"id": "9.4", "parent_id": "9", "level": 2, "name": "Compliance & Governance"}
+{"id": "10", "parent_id": "0", "level": 1, "name": "Agile & Project Management"}
+{"id": "10.1", "parent_id": "10", "level": 2, "name": "Scrum & Kanban"}
+{"id": "10.2", "parent_id": "10", "level": 2, "name": "Lean & Continuous Improvement"}
+{"id": "10.2.1", "parent_id": "10.2", "level": 3, "name": "Flow Principles (TOC/WIP)"}
+{"id": "10.2.2", "parent_id": "10.2", "level": 3, "name": "Queues & WIP Limits"}
+{"id": "10.2.3", "parent_id": "10.2", "level": 3, "name": "Value Stream Mapping"}
+{"id": "10.3", "parent_id": "10", "level": 2, "name": "Product Ownership"}
+{"id": "11", "parent_id": "0", "level": 1, "name": "Human Factors & UX Design"}
+{"id": "11.1", "parent_id": "11", "level": 2, "name": "Interaction Design"}
+{"id": "11.2", "parent_id": "11", "level": 2, "name": "Accessibility"}
+{"id": "11.3", "parent_id": "11", "level": 2, "name": "User Research"}
+{"id": "11.4", "parent_id": "11", "level": 2, "name": "AI & UX Design (Copilots, Explainability, Consent)"}

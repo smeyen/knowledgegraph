@@ -1,0 +1,380 @@
+[
+  {
+    "id": "0",
+    "level": 0,
+    "name": "Software Engineering",
+    "description": "Ein übergeordneter technischer Fachbereich, der alle Disziplinen zur Konzeption, Entwicklung, Bereitstellung und Wartung softwarebasierter Systeme umfasst. Dient ausschließlich als struktureller Ankerpunkt des gesamten Wissensgraphen."
+  },
+  {
+    "id": "1",
+    "level": 1,
+    "name": "Web Development",
+    "description": "Ein Bereich, der sich mit technischen Prinzipien, Standardprotokollen und Architekturen für browserbasierte Anwendungen und webfähige Systeme befasst. Er definiert die funktionalen Grundlagen, auf denen Webplattformen, Web-UIs und Web-Dienste operieren."
+  },
+  {
+    "id": "1.1",
+    "level": 2,
+    "name": "Web Architecture & Protocols",
+    "description": "Ein konzeptionelles und technisches Modell, das Kommunikationsstrukturen, Schnittstellen und Steuerflüsse webbasierter Systeme über Netzwerkprotokolle definiert."
+  },
+  {
+    "id": "1.2",
+    "level": 2,
+    "name": "Browser & Rendering Models",
+    "description": "Ein technischer Bereich, der Laufzeitverhalten, Parsing-Mechanismen und Darstellungsmodelle von Browsern für die visuelle Ausgabe von Webinhalten beschreibt."
+  },
+  {
+    "id": "1.3",
+    "level": 2,
+    "name": "Web UX & Accessibility",
+    "description": "Ein konzeptioneller Rahmen, der nutzbare und zugängliche Interaktionen in Weboberflächen durch Gestaltungsregeln und technische Anforderungen definiert."
+  },
+  {
+    "id": "1.4",
+    "level": 2,
+    "name": "Web Security",
+    "description": "Ein Set technischer Schutzmechanismen und Richtlinien, das Angriffsflächen im Web- und Browserkontext identifiziert und mitigiert."
+  },
+  {
+    "id": "1.5",
+    "level": 2,
+    "name": "Web APIs & Integration",
+    "description": "Ein Schnittstellen- und Integrationsmodell, das definierte Endpunkte zur Bereitstellung und Verknüpfung webfähiger Daten- und Funktionsdienste beschreibt."
+  },
+  {
+    "id": "1.6",
+    "level": 2,
+    "name": "Web Performance & Caching",
+    "description": "Ein Satz von Verfahren und Strategien zur Steuerung von Latenz, Ressourcennutzung und Zwischenspeicherung während der Ausführung von Webanwendungen."
+  },
+  {
+    "id": "1.7",
+    "level": 2,
+    "name": "SEO & Discoverability",
+    "description": "Ein technischer Rahmen, der bestimmt, wie Webinhalte strukturiert und ausgezeichnet werden, um von Such- und Indexsystemen erkannt und bewertet zu werden."
+  },
+  {
+    "id": "2",
+    "level": 1,
+    "name": "DevOps & Cloud Engineering",
+    "description": "Ein Bereich, der Übergänge zwischen Entwicklung und Betrieb automatisiert und für reproduzierbare Bereitstellung, Skalierung und Überwachung verteilter Systeme sorgt. Er adressiert Infrastruktur, Deployment-Pipelines, Plattformbetrieb und Zuverlässigkeit."
+  },
+  {
+    "id": "2.1",
+    "level": 2,
+    "name": "Continuous Delivery (CI/CD)",
+    "description": "Ein Mechanismen- und Prozessrahmen zur automatisierten Erstellung, Prüfung und Bereitstellung von Softwareartefakten über Build-, Test- und Deployment-Pipelines."
+  },
+  {
+    "id": "2.2",
+    "level": 2,
+    "name": "Infrastructure as Code (IaC)",
+    "description": "Ein deklaratives oder prozedurales Modell, mit dem Infrastrukturressourcen in ausführbaren Artefakten beschrieben, versioniert und reproduzierbar verwaltet werden."
+  },
+  {
+    "id": "2.3",
+    "level": 2,
+    "name": "Cloud Platforms",
+    "description": "Eine Klasse von Ausführungsumgebungen, die skalierbare Rechen-, Speicher- und Netzwerkressourcen sowie Plattformdienste für Anwendungen bereitstellt."
+  },
+  {
+    "id": "2.4",
+    "level": 2,
+    "name": "Team Topologies & Org Design",
+    "description": "Ein Satz organisatorischer Muster, der Teamzuschnitt, Kommunikationswege und Verantwortlichkeiten für die Entwicklung und den Betrieb von Softwaresystemen definiert."
+  },
+  {
+    "id": "2.5",
+    "level": 2,
+    "name": "SRE & Reliability Culture",
+    "description": "Eine Disziplin und Praxisbasis zur systematischen Sicherstellung, Messung und Verbesserung der Zuverlässigkeit produktiver technischer Dienste."
+  },
+  {
+    "id": "2.6",
+    "level": 2,
+    "name": "Platform Engineering & DevEx",
+    "description": "Ein technischer und organisatorischer Ansatz zur Bereitstellung interner Entwicklerplattformen und Werkzeuge zur Optimierung der Effizienz und Erlebnisqualität von Entwicklungsteams."
+  },
+  {
+    "id": "3",
+    "level": 1,
+    "name": "Software Architecture & Design",
+    "description": "Ein Bereich, der strukturelle und konzeptionelle Entscheidungen für softwarebasierte Systeme definiert und bewertet. Er legt Organisationsformen, Abstraktionsebenen und Interaktionsmodelle fest, die das technische Verhalten eines Systems bestimmen."
+  },
+  {
+    "id": "3.1",
+    "level": 2,
+    "name": "Architectural Patterns",
+    "description": "Ein Satz abstrahierter Strukturmodelle, die die Aufteilung, Kopplung und Interaktion von Komponenten in Softwaresystemen beschreiben."
+  },
+  {
+    "id": "3.2",
+    "level": 2,
+    "name": "Design Principles",
+    "description": "Ein Regelwerk zur Ausgestaltung modularer, erweiterbarer und langfristig wartbarer Softwarestrukturen."
+  },
+  {
+    "id": "3.3",
+    "level": 2,
+    "name": "API Integration & Governance",
+    "description": "Ein Rahmen für Gestaltung, Standardisierung und Steuerung von Schnittstellen, der Konsistenz, Lebenszyklus und Zugriffskontrolle von APIs definiert."
+  },
+  {
+    "id": "3.4",
+    "level": 2,
+    "name": "System Integration",
+    "description": "Ein Satz von Mustern und technischen Verfahren zur Kopplung und Koordination heterogener Softwaresysteme über definierte Austauschmechanismen."
+  },
+  {
+    "id": "3.5",
+    "level": 2,
+    "name": "Streaming & Real-Time",
+    "description": "Ein Architektur- und Verarbeitungsansatz zur kontinuierlichen Aufnahme, Weiterleitung und Auswertung von Datenströmen mit Echtzeitanforderungen."
+  },
+  {
+    "id": "4",
+    "level": 1,
+    "name": "Java Ecosystem",
+    "description": "Ein technologischer Bereich, der Sprache, Laufzeit, Bibliotheken, Frameworks und Tooling des JVM-Ökosystems umfasst. Er bildet die Grundlage für Anwendungen, die auf der Java Virtual Machine ausgeführt werden."
+  },
+  {
+    "id": "4.1",
+    "level": 2,
+    "name": "Spring & Spring Boot",
+    "description": "Eine Frameworkfamilie für die Konfiguration, Modularisierung und Bereitstellung von Anwendungen im JVM-Kontext."
+  },
+  {
+    "id": "4.2",
+    "level": 2,
+    "name": "Jakarta EE & MicroProfile",
+    "description": "Ein Spezifikations- und Laufzeitmodell für standardisierte, komponentenbasierte Dienste auf der JVM."
+  },
+  {
+    "id": "4.3",
+    "level": 2,
+    "name": "JVM Tooling",
+    "description": "Ein Satz von Werkzeugen zur Analyse, Überwachung, Optimierung und Verwaltung laufender JVM-Prozesse und -Artefakte."
+  },
+  {
+    "id": "4.4",
+    "level": 2,
+    "name": "Java Language & JVM Internals",
+    "description": "Ein Sprach- und Laufzeitmodell, das Syntax, Semantik und Ausführungsmechanismen von Java-Code auf der JVM definiert."
+  },
+  {
+    "id": "4.5",
+    "level": 2,
+    "name": "Kotlin",
+    "description": "Eine Programmiersprache im JVM-Ökosystem, die alternative Sprachkonstrukte und Typsystemeigenschaften für dieselbe Laufzeitumgebung bereitstellt."
+  },
+  {
+    "id": "5",
+    "level": 1,
+    "name": ".NET & C# Development",
+    "description": "Ein Bereich, der Sprache, Laufzeit, Frameworks und Tooling der .NET-Plattform umfasst. Er definiert die technischen Mittel zur Entwicklung, Ausführung und Bereitstellung von .NET-basierten Anwendungen."
+  },
+  {
+    "id": "5.1",
+    "level": 2,
+    "name": "ASP.NET (Classic & Core)",
+    "description": "Eine Frameworkfamilie zur Implementierung webfähiger Anwendungen, Dienste und Oberflächen auf Basis der .NET-Laufzeit."
+  },
+  {
+    "id": "5.2",
+    "level": 2,
+    "name": ".NET Cloud-Native",
+    "description": "Ein Satz von Technologien und Mustern zur Entwicklung containerisierter, skalierbarer und fehlertoleranter Anwendungen auf der .NET-Plattform."
+  },
+  {
+    "id": "5.3",
+    "level": 2,
+    "name": ".NET Tooling",
+    "description": "Eine Gruppe von Werkzeugen zur Erstellung, Analyse, Prüfung, Paketierung und Verwaltung von .NET-Projekten und -Artefakten."
+  },
+  {
+    "id": "5.4",
+    "level": 2,
+    "name": ".NET UI & Client Development",
+    "description": "Ein Bereich von Frameworks und Laufzeiten zur Implementierung grafischer Benutzeroberflächen und Clientanwendungen im .NET-Umfeld."
+  },
+  {
+    "id": "6",
+    "level": 1,
+    "name": "JavaScript Ecosystem",
+    "description": "Ein Bereich, der Sprachen, Runtimes, Frameworkfamilien und Tooling umfasst, die auf JavaScript oder TypeScript basieren. Er bildet die Grundlage für browserseitige und serverseitige Ausführungsumgebungen im Web- und Backend-Kontext."
+  },
+  {
+    "id": "6.1",
+    "level": 2,
+    "name": "JavaScript & TypeScript Core",
+    "description": "Ein Sprach- und Typsystemkern, der Syntax, Semantik und Typisierungsmodelle für JavaScript- und TypeScript-basierte Entwicklung definiert."
+  },
+  {
+    "id": "6.2",
+    "level": 2,
+    "name": "Node.js Runtime & Backend JS",
+    "description": "Eine serverseitige Laufzeitumgebung, die JavaScript- und TypeScript-Code zur Implementierung netzwerkfähiger Backend-Dienste ausführt."
+  },
+  {
+    "id": "6.3",
+    "level": 2,
+    "name": "Angular Ecosystem",
+    "description": "Eine Frameworkfamilie für die komponentenbasierte Strukturierung, Entwicklung und Ausführung von Frontend-Anwendungen."
+  },
+  {
+    "id": "6.4",
+    "level": 2,
+    "name": "React & Next.js Ecosystem",
+    "description": "Eine Frameworkfamilie zur deklarativen Modellierung von Benutzeroberflächen und zur Kombination von client- und serverseitigen Renderingmodellen."
+  },
+  {
+    "id": "6.5",
+    "level": 2,
+    "name": "Vue & Nuxt Ecosystem",
+    "description": "Eine Frameworkfamilie zur reaktiven, komponenten- und compositionsbasierten Modellierung von Benutzeroberflächen im Browser- und Serverkontext."
+  },
+  {
+    "id": "6.6",
+    "level": 2,
+    "name": "Tooling & Build Systems",
+    "description": "Eine Gruppe von Werkzeugketten zur Modulverwaltung, Transformation, Analyse und Bündelung von JavaScript- und TypeScript-Projekten."
+  },
+  {
+    "id": "7",
+    "level": 1,
+    "name": "AI & Machine Learning",
+    "description": "Ein Bereich, der Verfahren, Modelle, Pipelines und Betriebsformen für daten- und modellgetriebene Systeme definiert. Er umfasst Trainingsprozesse, Inferenzmechanismen und organisatorische Abläufe zur produktiven Nutzung KI-basierter Funktionen."
+  },
+  {
+    "id": "7.1",
+    "level": 2,
+    "name": "ML Engineering",
+    "description": "Eine technische Disziplin zur Erstellung, Optimierung und produktiven Bereitstellung datengetriebener Modelle in Softwaresystemen."
+  },
+  {
+    "id": "7.2",
+    "level": 2,
+    "name": "Generative AI",
+    "description": "Ein Modell- und Ausführungsansatz, der aus Eingabedaten neue Inhalte oder Strukturen erzeugt und dafür spezialisierte KI-Modelle nutzt."
+  },
+  {
+    "id": "7.3",
+    "level": 2,
+    "name": "MLOps & LLMOps",
+    "description": "Ein Betriebs- und Governance-Rahmen zur automatisierten Bereitstellung, Überwachung und Steuerung von ML- und Sprachmodell-basierten Systemen."
+  },
+  {
+    "id": "7.4",
+    "level": 2,
+    "name": "Features & Labeling",
+    "description": "Ein methodischer Bereich zur Ableitung, Transformation und Annotation von Eingabedaten, die als Merkmale für Modelle dienen."
+  },
+  {
+    "id": "8",
+    "level": 1,
+    "name": "Testing & Quality Assurance",
+    "description": "Ein Bereich, der Methoden und technische Mechanismen dient, um softwarebasierte Systeme systematisch zu prüfen, zu validieren und qualitativ abzusichern. Er adressiert Fehlerprävention, Stabilität und reproduzierbare Verifikation."
+  },
+  {
+    "id": "8.1",
+    "level": 2,
+    "name": "Unit & Integration Testing",
+    "description": "Ein Satz von Prüfverfahren, der die korrekte Funktion einzelner Komponenten und deren Zusammenspiel in begrenzten Systemausschnitten validiert."
+  },
+  {
+    "id": "8.2",
+    "level": 2,
+    "name": "Test Automation",
+    "description": "Ein technischer Ansatz zur automatisierten Ausführung, Auswertung und Wiederholung definierter Testfälle auf unterschiedlichen Systemebenen."
+  },
+  {
+    "id": "8.3",
+    "level": 2,
+    "name": "Release Quality & Gates",
+    "description": "Ein Regel- und Metrikensystem, das Qualitätskriterien für Releases festlegt und über definierte Prüfpunkte die Freigabe von Software steuert."
+  },
+  {
+    "id": "9",
+    "level": 1,
+    "name": "Security & Privacy Engineering",
+    "description": "Ein Bereich, der technische Maßnahmen, Verfahren und Architekturen zur Absicherung softwarebasierter Systeme definiert. Er befasst sich mit Bedrohungsmodellen, Identitätskontrolle, Angriffsflächenreduktion und regulatorischen Schutzanforderungen."
+  },
+  {
+    "id": "9.1",
+    "level": 2,
+    "name": "Application Security",
+    "description": "Ein technischer Bereich, der sich auf die Härtung von Softwareanwendungen durch Schutzmaßnahmen gegen Angriffe und Schwachstellen konzentriert."
+  },
+  {
+    "id": "9.2",
+    "level": 2,
+    "name": "Identity & Access Management",
+    "description": "Ein Modell zur Verwaltung von Identitäten, Authentisierungsvorgängen und Autorisierungsentscheidungen in technischen Systemen."
+  },
+  {
+    "id": "9.3",
+    "level": 2,
+    "name": "Security Automation",
+    "description": "Ein Ansatz zur automatisierten Erkennung, Bewertung und Reaktion auf sicherheitsrelevante Ereignisse in IT-Systemen."
+  },
+  {
+    "id": "9.4",
+    "level": 2,
+    "name": "Compliance & Governance",
+    "description": "Ein Rahmenwerk, das technische und organisatorische Maßnahmen zur Einhaltung regulatorischer und interner Sicherheitsvorgaben definiert."
+  },
+  {
+    "id": "10",
+    "level": 1,
+    "name": "Agile & Project Management",
+    "description": "Ein Bereich, der strukturelle und prozessuale Modelle für die Planung, Priorisierung und Steuerung softwarebezogener Arbeit umfasst. Er konzentriert sich auf Flussoptimierung, Teamorganisation und inkrementelle Wertlieferung."
+  },
+  {
+    "id": "10.1",
+    "level": 2,
+    "name": "Scrum & Kanban",
+    "description": "Ein Satz von Prozessframeworks zur taktischen Steuerung iterativer oder flussorientierter Arbeit in Teams."
+  },
+  {
+    "id": "10.2",
+    "level": 2,
+    "name": "Lean & Continuous Improvement",
+    "description": "Ein methodischer Rahmen zur systematischen Reduktion von Verschwendung und zur fortlaufenden Optimierung von Wertströmen und Prozessen."
+  },
+  {
+    "id": "10.3",
+    "level": 2,
+    "name": "Product Ownership",
+    "description": "Ein Rollen- und Verantwortungsmodell zur fachlichen Steuerung von Anforderungen und Prioritäten in der Produktentwicklung."
+  },
+  {
+    "id": "11",
+    "level": 1,
+    "name": "Human Factors & UX Design",
+    "description": "Ein Bereich, der Interaktionsmodelle, Nutzerverhalten und Gestaltungskonzepte definiert, die das Verhalten digitaler Systeme für Menschen vorhersehbar und bedienbar machen. Er integriert Erkenntnisse aus Psychologie, Informationsarchitektur und Interface-Design."
+  },
+  {
+    "id": "11.1",
+    "level": 2,
+    "name": "Interaction Design",
+    "description": "Ein Gestaltungsrahmen, der Struktur und Ablauf von Interaktionen zwischen Nutzer und System definiert."
+  },
+  {
+    "id": "11.2",
+    "level": 2,
+    "name": "Accessibility",
+    "description": "Ein technischer und konzeptioneller Bereich, der Anforderungen und Maßnahmen zur barrierefreien Nutzbarkeit digitaler Oberflächen beschreibt."
+  },
+  {
+    "id": "11.3",
+    "level": 2,
+    "name": "User Research",
+    "description": "Ein Methodenset zur Erhebung, Analyse und Auswertung von Nutzerverhalten und -bedürfnissen als Grundlage für Design- und Produktentscheidungen."
+  },
+  {
+    "id": "11.4",
+    "level": 2,
+    "name": "AI & UX Design",
+    "description": "Ein Gestaltungsrahmen, der den Einsatz von KI-Funktionen in Benutzeroberflächen sowie deren Verständlichkeit und Kontrollierbarkeit für Nutzer definiert."
+  }
+]
